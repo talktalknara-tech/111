@@ -65,9 +65,12 @@ export default function Process() {
               <ShieldCheck className="h-6 w-6" />
             </div>
             <div>
-              <h4 className="font-extrabold text-gray-900 text-lg leading-tight">출동 가능 구역 안내</h4>
-              <p className="text-xs text-gray-600 mt-1 font-semibold">
-                서울 전체, 수도권(인천, 부천, 김포, 고양, 일산, 안양, 수원, 용인, 성남, 하남, 남양주 등) 전 구역 24시간 철야 대기를 지원합니다.
+              <h4 className="font-extrabold text-gray-900 text-lg leading-tight">출동 가능 구역 안내 - 김포·인천·서울 전지역</h4>
+              <p className="text-xs text-gray-600 mt-1 font-semibold leading-relaxed">
+                <strong className="text-brand-700">김포</strong>(구래동·장기동·운양동·풍무동·사우동·고촌읍 등),
+                <strong className="text-brand-700"> 인천</strong>(서구·계양구·부평구·남동구·연수구·미추홀구 등),
+                <strong className="text-brand-700"> 서울</strong>(강서구·양천구·구로구·영등포구·마포구·은평구 등) 전지역 24시간 철야 대기합니다.
+                부천·고양·일산·안양·수원·용인·성남·하남·남양주 등 경기 인접 수도권도 출동 가능합니다.
               </p>
             </div>
           </div>

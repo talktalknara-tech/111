@@ -43,7 +43,7 @@ export default function Hero({ onScrollToInquiry, onScrollToServices }: HeroProp
               className="inline-flex items-center space-x-2 bg-brand-500/20 border border-brand-500/40 text-brand-200 px-3.5 py-1.5 rounded-full text-[11px] font-semibold tracking-wide backdrop-blur-sm"
             >
               <Zap className="h-3 w-3 animate-bounce text-yellow-400 shrink-0" />
-              <span>수도권 전지역 30분 출동 대기</span>
+              <span>김포·인천·서울 30분 출동 대기</span>
             </motion.div>
 
             {/* Main Headline */}
@@ -65,7 +65,7 @@ export default function Hero({ onScrollToInquiry, onScrollToServices }: HeroProp
               className="text-xs sm:text-base md:text-lg text-slate-100 font-semibold max-w-xl leading-relaxed bg-slate-950/75 p-4 sm:p-5 rounded-2xl border border-white/10 backdrop-blur-md shadow-xl"
             >
               업체명 <span className="text-white font-black underline decoration-brand-400 decoration-2 underline-offset-4">“관통사들”</span>은 미해결 시 무료 0원 원칙을 지킵니다. 
-              하수구 막힘 신속 관통부터 세련된 고급 수전 및 수도 배관 교체까지 거품 없는 투명한 견적으로 당일 정직하게 케어해 드립니다.
+              하수구 막힘 신속 관통부터 세련된 고급 수전 및 수도 배관 교체까지 거품 없는 투명한 견적으로 김포·인천·서울 전지역에서 당일 정직하게 케어해 드립니다.
             </motion.p>
 
             {/* Action buttons area */}

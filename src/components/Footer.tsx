@@ -50,7 +50,7 @@ export default function Footer({ onScrollToSection, onOpenAdmin }: FooterProps) 
               >
                 010-6333-9873
               </a>
-              <p className="text-[11px] text-slate-400 mt-1 font-semibold">📍 수도권(서울·경기·인천) 전지점 동기화 출동 대기중</p>
+              <p className="text-[11px] text-slate-400 mt-1 font-semibold">📍 김포·인천·서울 전지점 동기화 출동 대기중 (경기 인접 수도권 포함)</p>
             </div>
             <div className="pt-2">
               <button
