@@ -1,5 +1,5 @@
 import { motion } from 'motion/react';
-import { PROCESS_STEPS } from '../data';
+import { PROCESS_STEPS, SERVICE_AREAS } from '../data';
 import { CheckSquare, ArrowRight, ShieldCheck } from 'lucide-react';
 
 export default function Process() {
@@ -58,27 +58,38 @@ export default function Process() {
           </div>
         </div>
 
-        {/* Service area list tag banners */}
-        <div className="mt-16 bg-brand-50/60 border border-brand-100 rounded-3xl p-6 md:p-8 flex flex-col md:flex-row items-center justify-between gap-6">
-          <div className="flex items-center space-x-4">
-            <div className="p-3.5 bg-brand-600 text-white rounded-2xl shadow-md">
-              <ShieldCheck className="h-6 w-6" />
+        {/* Service area guide */}
+        <div className="mt-16 bg-brand-50/60 border border-brand-100 rounded-3xl p-6 md:p-8">
+          <div className="flex flex-col lg:flex-row lg:items-center lg:justify-between gap-5">
+            <div className="flex items-start sm:items-center gap-4">
+              <div className="p-3.5 bg-brand-600 text-white rounded-2xl shadow-md shrink-0">
+                <ShieldCheck className="h-6 w-6" />
+              </div>
+              <div>
+                <h4 className="font-extrabold text-gray-900 text-lg leading-tight">출동 가능 구역 안내 - 김포·인천·서울 전지역</h4>
+                <p className="text-xs sm:text-sm text-brand-700 mt-1.5 font-bold leading-relaxed">
+                  김포·인천·서울 권역별 30분 내 신속 출동, 24시간 철야 대기합니다.
+                </p>
+              </div>
             </div>
-            <div>
-              <h4 className="font-extrabold text-gray-900 text-lg leading-tight">출동 가능 구역 안내 - 김포·인천·서울 전지역</h4>
-              <p className="text-xs text-gray-600 mt-1 font-semibold leading-relaxed">
-                <strong className="text-brand-700">김포</strong>(구래동·장기동·운양동·풍무동·사우동·고촌읍 등),
-                <strong className="text-brand-700"> 인천</strong>(서구·계양구·부평구·남동구·연수구·미추홀구 등),
-                <strong className="text-brand-700"> 서울</strong>(강서구·양천구·구로구·영등포구·마포구·은평구 등) 전지역 24시간 철야 대기합니다.
-                부천·고양·일산·안양·수원·용인·성남·하남·남양주 등 경기 인접 수도권도 출동 가능합니다.
-              </p>
+            <div className="flex flex-wrap gap-2 justify-start lg:justify-end">
+              <span className="bg-white text-gray-700 border border-gray-200/80 px-3 py-1.5 rounded-xl text-xs font-bold shadow-sm">⚡ 10분내 즉각 피드백</span>
+              <span className="bg-white text-gray-700 border border-gray-200/80 px-3 py-1.5 rounded-xl text-xs font-bold shadow-sm">📍 전 지점 차량 실시간 동기화</span>
+              <span className="bg-white text-gray-700 border border-gray-200/80 px-3 py-1.5 rounded-xl text-xs font-bold shadow-sm">🌙 야간/심야 주말 정찰출동</span>
             </div>
           </div>
-          <div className="flex flex-wrap gap-2 justify-center md:justify-end">
-            <span className="bg-white text-gray-700 border border-gray-200/80 px-3 py-1.5 rounded-xl text-xs font-bold shadow-sm">⚡ 10분내 즉각 피드백</span>
-            <span className="bg-white text-gray-700 border border-gray-200/80 px-3 py-1.5 rounded-xl text-xs font-bold shadow-sm">📍 전 지점 차량 실시간 동기화</span>
-            <span className="bg-white text-gray-700 border border-gray-200/80 px-3 py-1.5 rounded-xl text-xs font-bold shadow-sm">🌙 야간/심야 주말 정찰출동</span>
-          </div>
+
+          <dl className="mt-6 grid grid-cols-1 sm:grid-cols-2 gap-3">
+            {SERVICE_AREAS.map((area) => (
+              <div
+                key={area.region}
+                className="bg-white border border-brand-100/80 rounded-2xl px-4 py-3.5 shadow-sm"
+              >
+                <dt className="text-sm font-extrabold text-brand-700">{area.region}</dt>
+                <dd className="text-xs text-gray-600 mt-1.5 font-semibold leading-relaxed">{area.detail}</dd>
+              </div>
+            ))}
+          </dl>
         </div>
 
       </div>

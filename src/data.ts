@@ -145,6 +145,25 @@ export const PROCESS_STEPS = [
   }
 ];
 
+export const SERVICE_AREAS = [
+  {
+    region: '인천',
+    detail: '계양구(계산동·작전동·효성동·박촌동 등)·서구·부평구·남동구·연수구·미추홀구 등 인천 전지역'
+  },
+  {
+    region: '김포',
+    detail: '고촌읍·풍무동·사우동·장기동·운양동·구래동 등 김포시 전지역'
+  },
+  {
+    region: '서울',
+    detail: '강서구·양천구·영등포구·동작구·구로구·마포구·은평구 등 서울 서남·서부권 집중 출동'
+  },
+  {
+    region: '경기 인접권',
+    detail: '부천·고양·일산·광명·안양 등 경기 인접 수도권 출동 가능'
+  }
+];
+
 export const CASE_STUDIES: CaseStudy[] = [
   {
     id: 'gyeyang_interior_bathroom',
