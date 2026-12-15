@@ -26,6 +26,7 @@ export default function Header({ onScrollToSection, onOpenInquiry, onOpenAdmin }
   const menuItems = [
     { id: 'hero', label: '홈' },
     { id: 'services', label: '전문서비스' },
+    { id: 'cases', label: '시공사례' },
     { id: 'process', label: '진행절차' },
     { id: 'inquiry', label: '서비스문의' },
     { id: 'faq', label: '자주묻는질문' },
@@ -72,7 +73,7 @@ export default function Header({ onScrollToSection, onOpenInquiry, onOpenAdmin }
           </div>
 
           {/* Desktop Navigation */}
-          <nav className="hidden md:flex items-center space-x-8">
+          <nav className="hidden md:flex items-center space-x-6">
             {menuItems.map((item) => (
               <button
                 key={item.id}

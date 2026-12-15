@@ -7,6 +7,7 @@ import { useState } from 'react';
 import Header from './components/Header';
 import Hero from './components/Hero';
 import Services from './components/Services';
+import CaseStudies from './components/CaseStudies';
 import Process from './components/Process';
 import InquiryForm from './components/InquiryForm';
 import FaqSection from './components/FaqSection';
@@ -58,6 +59,9 @@ export default function App() {
 
         {/* Specialized Services Selection Guide */}
         <Services onSelectServiceForInquiry={handleSelectServiceForInquiry} />
+
+        {/* Real work case studies (localized: 인천 계양구) */}
+        <CaseStudies onOpenInquiry={() => handleScrollToSection('inquiry')} />
 
         {/* Work Sequence Process Steps */}
         <Process />

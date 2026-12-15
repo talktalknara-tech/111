@@ -25,3 +25,24 @@ export interface FaqItem {
   question: string;
   answer: string;
 }
+
+export interface CaseStep {
+  step: string;
+  title: string;
+  description: string;
+  imageSrc: string;
+  imageAlt: string;
+}
+
+export interface CaseStudy {
+  id: string;
+  title: string;
+  location: string;
+  tags: string[];
+  summary: string;
+  problem: string;
+  solution: string;
+  highlights: string[];
+  details: { label: string; value: string }[];
+  steps: CaseStep[];
+}

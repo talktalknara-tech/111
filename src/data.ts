@@ -9,7 +9,7 @@ import koreanDrainPlumber from './assets/images/young_drain_plumber_179005574982
 import koreanFacilityTech from './assets/images/young_facility_tech_1790055764392.jpg';
 import leakDetection from './assets/images/young_leak_tech_1790055778091.jpg';
 import waterHeater from './assets/images/young_water_heater_1790055792109.jpg';
-import { ServiceItem, FaqItem } from './types';
+import { ServiceItem, FaqItem, CaseStudy } from './types';
 
 export const IMAGES = {
   hero: heroBanner,
@@ -143,6 +143,67 @@ export const PROCESS_STEPS = [
     title: '철저한 보증 사후 기술 책임제 (무상 A/S)',
     description: '모든 설비 완료 건은 당일 작업 상황 기록을 남겨 추후 동일 문제 발생 시 철저한 자체 하자 보수 무상 책임을 집니다.'
   }
+];
+
+export const CASE_STUDIES: CaseStudy[] = [
+  {
+    id: 'gyeyang_interior_bathroom',
+    title: '인천 계양구 계산동·작전동 인테리어 후 욕실 배관 막힘 해결',
+    location: '인천광역시 계양구 계산동·작전동',
+    tags: ['인천 계양구', '인테리어 후 배관 막힘', '이물질 인양', '배관 내시경'],
+    summary:
+      '인테리어 마감 직후 욕실 바닥 배수구 물이 내려가지 않고 역류하던 현장입니다. 배관 내시경으로 원인을 확인한 뒤 리지드 플렉스 샤프트와 인양 작업으로 배관을 뜯지 않고 이물질만 제거해 통수를 완료했습니다.',
+    problem:
+      '욕실 타일·위생기기 교체 공사가 끝난 뒤 바닥 배수구의 배수 속도가 급격히 느려지고, 샤워를 하면 물이 발목까지 차오르는 상태였습니다. 인테리어 자재 부스러기가 배수 횡주관에 걸려 통수 단면을 막고 있었습니다.',
+    solution:
+      '바닥 배수구로 배관 내시경을 투입해 막힘 위치와 이물질 상태를 먼저 확인했습니다. 이어 리지드 플렉스 샤프트(RIDGID FlexShaft)로 관 내벽을 스케일링하고, 떨어져 나온 플라스틱 부속 파편·시멘트 잔여물·보양재 조각을 인양해 전량 수거했습니다. 배관 탈거나 바닥 타공 없이 진행했으며, 마지막에는 만수위 통수 테스트와 내시경 재촬영으로 배수 상태를 확인했습니다.',
+    highlights: [
+      '배관 탈거·바닥 타공 없는 무손상 작업',
+      '플라스틱 부속 파편·시멘트 잔여물 전량 인양',
+      '작업 전후 배관 내시경 촬영으로 결과 확인',
+      '만수위 통수 테스트 통과 후 마감',
+    ],
+    details: [
+      { label: '접수 증상', value: '인테리어 완료 후 욕실 바닥 배수 역류·배수 지연' },
+      { label: '확인된 원인', value: '인테리어 자재 부스러기(플라스틱 파편·시멘트 잔여물)로 관로 정체' },
+      { label: '투입 장비', value: '배관 내시경, RIDGID FlexShaft 플렉스 샤프트, 이물질 인양구' },
+      { label: '작업 결과', value: '무탈거 이물질 제거 후 통수 정상, 배관 손상 없음' },
+    ],
+    steps: [
+      {
+        step: '01',
+        title: '배관 내시경 정밀 진단',
+        description:
+          '바닥 배수구로 내시경 카메라를 투입해 관로 내부를 직접 확인했습니다. 인테리어 자재 부스러기가 관경을 막고 있는 상태였습니다.',
+        imageSrc: '/cases/gyeyang-01/step1.jpg',
+        imageAlt: '인천 계양구 욕실 배수구 배관 내시경 진단 화면 - 인테리어 자재 부스러기로 막힌 관로',
+      },
+      {
+        step: '02',
+        title: '리지드 플렉스 샤프트 시공',
+        description:
+          'RIDGID FlexShaft 장비로 관 내벽 스케일링을 진행했습니다. 고무 헤드가 회전하며 굳어붙은 이물질을 배관 손상 없이 분리합니다.',
+        imageSrc: '/cases/gyeyang-01/step2.jpg',
+        imageAlt: '리지드 플렉스 샤프트 RIDGID FlexShaft 장비로 욕실 바닥 배수관 스케일링 시공',
+      },
+      {
+        step: '03',
+        title: '이물질 인양 및 수거',
+        description:
+          '끌어낸 플라스틱 부속 파편과 시멘트 잔여물, 보양재 조각을 전량 수거했습니다. 배수구 트랩 안쪽까지 확인하며 남은 잔여물을 제거했습니다.',
+        imageSrc: '/cases/gyeyang-01/step3.jpg',
+        imageAlt: '인테리어 후 배관에서 인양한 플라스틱 파편과 시멘트 잔여물 수거 현장',
+      },
+      {
+        step: '04',
+        title: '통수 테스트·내시경 재확인',
+        description:
+          '만수위 통수 테스트 후 내시경으로 관로를 다시 촬영해 물이 걸림 없이 흐르는 것을 확인했습니다. 시공 후 배관 탈거나 추가 타공은 없었습니다.',
+        imageSrc: '/cases/gyeyang-01/step4.jpg',
+        imageAlt: '이물질 제거 후 통수 완료된 배관 내부를 내시경으로 재확인하는 화면',
+      },
+    ],
+  },
 ];
 
 export const FAQS: FaqItem[] = [
