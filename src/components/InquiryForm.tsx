@@ -159,7 +159,7 @@ export default function InquiryForm({ preselectedService, onClearPreselected, on
             
             <div className="mb-8">
               <h2 className="text-2xl sm:text-3xl font-extrabold text-gray-900 tracking-tight">
-                통비대면 무료 간편 기술 견적
+                비대면 무료 간편 기술 견적
               </h2>
               <p className="text-gray-500 text-xs sm:text-sm mt-2 font-medium">
                 원하시는 수리 종류와 내용을 기재하시면 전담 엔지니어가 접수 후 10분 내 연락드립니다.

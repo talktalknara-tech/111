@@ -1,3 +1,3 @@
 User-agent: *
 Allow: /
-Sitemap: http://www.pipesystem.co.kr/sitemap.xml
+Sitemap: https://www.pipesystem.co.kr/sitemap.xml

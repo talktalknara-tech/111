@@ -142,7 +142,7 @@ export default function Hero({ onScrollToInquiry, onScrollToServices }: HeroProp
                   <div>
                     <h3 className="font-bold text-sm sm:text-base text-white">동일 문제 무상 재수리 A/S</h3>
                     <p className="text-[11px] sm:text-xs text-slate-300 mt-1 leading-relaxed">
-                      작업 마스터들의 수리 진행 건은 기술 보증서를 대유하여 동일 지점 재발에 대해 든든하게 사후 기술 교정을 지원합니다.
+                      작업 마스터들의 수리 진행 건은 기술 보증서를 발급하여 동일 지점 재발에 대해 든든하게 사후 기술 교정을 지원합니다.
                     </p>
                   </div>
                 </div>

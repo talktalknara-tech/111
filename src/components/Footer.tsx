@@ -24,7 +24,7 @@ export default function Footer({ onScrollToSection, onOpenAdmin }: FooterProps) 
               </div>
             </div>
             <p className="text-xs text-slate-400 leading-relaxed font-semibold max-w-sm">
-              관통사들은 정밀 배관 진단 및 최첨단 스케일링 전용 장비를 바탕으로 고객님의 막한 가슴과 막힌 배관을 단번에 뚫어드리는 정직한 무결점 기술 보장 서비스입니다.
+              관통사들은 정밀 배관 진단 및 최첨단 스케일링 전용 장비를 바탕으로 고객님의 답답한 가슴과 막힌 배관을 단번에 뚫어드리는 정직한 무결점 기술 보장 서비스입니다.
             </p>
           </div>
 
