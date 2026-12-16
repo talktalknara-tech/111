@@ -257,11 +257,11 @@ export const CASE_STUDIES: CaseStudy[] = [
       },
       {
         step: '02',
-        title: 'RIDGID FlexShaft 장비 투입',
+        title: '플렉스 샤프트 투입·슬러지 스케일링',
         description:
-          'RIDGID FlexShaft K9-102+ 플렉스 샤프트를 맨홀 배관으로 투입해, 관 내벽에 굳어붙은 유지방 슬러지를 회전 스케일링으로 분리했습니다.',
+          'RIDGID FlexShaft K9-102+ 플렉스 샤프트 케이블을 맨홀 배관 안으로 투입해, 관 내벽에 굳어붙은 유지방 슬러지를 회전 스케일링으로 분리했습니다.',
         imageSrc: '/cases/gimpo-01/step2.jpg',
-        imageAlt: '리지드 플렉스 샤프트 RIDGID FlexShaft K9-102+ 장비로 오수 맨홀 배관에 플렉스 샤프트 케이블을 투입',
+        imageAlt: 'RIDGID FlexShaft 플렉스 샤프트 케이블이 투입된 김포시 풍무동·사우동 오수 맨홀 배관과 유지방 기름 슬러지',
       },
       {
         step: '03',
