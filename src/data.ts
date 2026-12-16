@@ -261,7 +261,7 @@ export const CASE_STUDIES: CaseStudy[] = [
         description:
           'RIDGID FlexShaft K9-102+ 플렉스 샤프트를 맨홀 배관으로 투입해, 관 내벽에 굳어붙은 유지방 슬러지를 회전 스케일링으로 분리했습니다.',
         imageSrc: '/cases/gimpo-01/step2.jpg',
-        imageAlt: '리지드 플렉스 샤프트 RIDGID FlexShaft K9-102+ 장비와 맨홀에 투입된 플렉스 샤프트 케이블',
+        imageAlt: '리지드 플렉스 샤프트 RIDGID FlexShaft K9-102+ 장비로 오수 맨홀 배관에 플렉스 샤프트 케이블을 투입',
       },
       {
         step: '03',
