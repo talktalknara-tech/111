@@ -189,7 +189,7 @@ export default function CaseStudies({ onOpenInquiry }: CaseStudiesProps) {
                 <div>
                   <p className="text-sm font-extrabold text-gray-900">같은 증상으로 고민 중이신가요?</p>
                   <p className="text-[12px] text-gray-600 font-semibold mt-1 leading-relaxed">
-                    인테리어 후 배관 막힘은 원인을 먼저 확인해야 재시공 비용을 줄일 수 있습니다. 24시간 상담 가능합니다.
+                    배관 막힘은 원인을 먼저 확인해야 불필요한 굴착·재시공 비용을 줄일 수 있습니다. 24시간 상담 가능합니다.
                   </p>
                 </div>
               </div>
