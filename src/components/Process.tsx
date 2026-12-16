@@ -66,9 +66,9 @@ export default function Process() {
                 <ShieldCheck className="h-6 w-6" />
               </div>
               <div>
-                <h4 className="font-extrabold text-gray-900 text-lg leading-tight">출동 가능 구역 안내 - 김포·인천·서울 주요권</h4>
+                <h4 className="font-extrabold text-gray-900 text-lg leading-tight">출동 가능 구역 안내 - 서울·인천·김포·부천 주요권</h4>
                 <p className="text-xs sm:text-sm text-brand-700 mt-1.5 font-bold leading-relaxed">
-                  김포·인천·서울 권역별 30분 내 신속 출동, 24시간 철야 대기합니다.
+                  서울·인천·김포·부천 권역별 30분 내 신속 출동, 24시간 철야 대기합니다.
                 </p>
               </div>
             </div>
