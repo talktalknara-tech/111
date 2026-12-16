@@ -65,7 +65,7 @@ export default function Hero({ onScrollToInquiry, onScrollToServices }: HeroProp
               className="text-xs sm:text-base md:text-lg text-slate-100 font-semibold max-w-xl leading-relaxed bg-slate-950/75 p-4 sm:p-5 rounded-2xl border border-white/10 backdrop-blur-md shadow-xl"
             >
               업체명 <span className="text-white font-black underline decoration-brand-400 decoration-2 underline-offset-4">“관통사들”</span>은 미해결 시 무료 0원 원칙을 지킵니다. 
-              하수구 막힘 신속 관통부터 세련된 고급 수전 및 수도 배관 교체까지 거품 없는 투명한 견적으로 김포·인천·서울 전지역에서 당일 정직하게 케어해 드립니다.
+              하수구 막힘 신속 관통부터 세련된 고급 수전 및 수도 배관 교체까지 거품 없는 투명한 견적으로 김포·인천·서울 주요권에서 당일 정직하게 케어해 드립니다.
             </motion.p>
 
             {/* Action buttons area */}
