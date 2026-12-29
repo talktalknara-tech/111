@@ -1,5 +1,5 @@
 import { motion } from 'motion/react';
-import { Phone, MessageSquare, ShieldCheck, Clock, Zap } from 'lucide-react';
+import { Phone, MessageSquare, ShieldCheck, Clock, Zap, Snowflake, ChevronRight } from 'lucide-react';
 import { IMAGES } from '../data';
 
 interface HeroProps {
@@ -45,6 +45,30 @@ export default function Hero({ onScrollToInquiry, onScrollToServices }: HeroProp
               <Zap className="h-3 w-3 animate-bounce text-yellow-400 shrink-0" />
               <span>서울·인천·김포·부천 30분 출동 대기</span>
             </motion.div>
+
+            {/* Winter thaw urgent banner */}
+            <motion.button
+              type="button"
+              onClick={onScrollToServices}
+              initial={{ opacity: 0, y: -12 }}
+              animate={{ opacity: 1, y: 0 }}
+              transition={{ duration: 0.5, delay: 0.05 }}
+              aria-label="겨울철 수도·보일러 동파 해빙 24시 긴급출동 서비스 보기"
+              className="group w-full sm:w-auto max-w-full inline-flex items-center gap-2.5 sm:gap-3 rounded-2xl bg-gradient-to-r from-cyan-100 via-sky-300 to-blue-400 px-3 py-2 sm:px-4 sm:py-2.5 text-left text-slate-950 ring-1 ring-white/60 shadow-lg shadow-sky-500/30 hover:shadow-sky-400/50 hover:-translate-y-0.5 active:translate-y-0 transition-all cursor-pointer"
+            >
+              <span className="flex h-7 w-7 sm:h-9 sm:w-9 shrink-0 items-center justify-center rounded-xl bg-slate-950 shadow-md">
+                <Snowflake className="h-4 w-4 sm:h-5 sm:w-5 text-cyan-300 animate-[spin_7s_linear_infinite]" />
+              </span>
+              <span className="flex min-w-0 flex-1 sm:flex-none flex-col">
+                <span className="text-[13px] sm:text-[15px] md:text-base font-black leading-snug tracking-tight break-keep">
+                  겨울철 수도·보일러 동파 해빙 24시 긴급출동
+                </span>
+                <span className="text-[10.5px] sm:text-xs font-bold leading-snug text-sky-950/85 break-keep">
+                  얼어붙은 언수도·배관 고온 스팀 해빙
+                </span>
+              </span>
+              <ChevronRight className="hidden sm:block h-4 w-4 sm:h-5 sm:w-5 shrink-0 text-slate-900/70 transition-transform group-hover:translate-x-0.5" />
+            </motion.button>
 
             {/* Main Headline */}
             <motion.h1
