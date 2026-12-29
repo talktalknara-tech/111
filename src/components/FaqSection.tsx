@@ -2,6 +2,7 @@ import { useState } from 'react';
 import { motion, AnimatePresence } from 'motion/react';
 import { FAQS } from '../data';
 import { HelpCircle, ChevronDown, MessageSquare, Phone } from 'lucide-react';
+import { SMS_HREF } from '../sms';
 
 export default function FaqSection() {
   const [openId, setOpenId] = useState<string | null>('faq_1');
@@ -84,7 +85,7 @@ export default function FaqSection() {
               <span>전화 즉시 물어보기</span>
             </a>
             <a
-              href="sms:010-6333-9873?body=안녕하세요 관통사들! 하수구/설비 빠른 기술 질문드립니다."
+              href={SMS_HREF}
               className="flex items-center space-x-2 bg-blue-600 hover:bg-blue-500 text-white font-bold px-5 py-2.5 rounded-xl text-xs sm:text-sm shadow-sm transition-all cursor-pointer"
             >
               <MessageSquare className="h-4 w-4 fill-current shrink-0 text-white" />

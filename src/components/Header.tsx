@@ -1,5 +1,6 @@
 import { useState, useEffect } from 'react';
 import { Phone, Menu, X, MessageSquare, Wrench, ChevronRight } from 'lucide-react';
+import { SMS_HREF } from '../sms';
 
 interface HeaderProps {
   onScrollToSection: (sectionId: string) => void;
@@ -169,7 +170,7 @@ export default function Header({ onScrollToSection, onOpenInquiry, onOpenAdmin }
               <span>전화 즉시 상담 연결</span>
             </a>
             <a
-              href="sms:010-6333-9873?body=안녕하세요 관통사들! 하수구·변기·싱크대·종합설비 빠른 상담 및 출동 문의드립니다."
+              href={SMS_HREF}
               className="flex items-center justify-center space-x-2 bg-gradient-to-r from-blue-600 to-indigo-600 hover:from-blue-500 hover:to-indigo-500 text-white py-3.5 rounded-xl font-bold text-center text-sm shadow-md cursor-pointer"
             >
               <MessageSquare className="h-4 w-4 shrink-0" />

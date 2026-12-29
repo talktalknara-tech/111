@@ -1,4 +1,5 @@
 import { Phone, MessageSquare } from 'lucide-react';
+import { SMS_HREF } from '../sms';
 
 interface MobileFloatingCtaProps {
   onOpenInquiry: () => void;
@@ -19,7 +20,7 @@ export default function MobileFloatingCta({ onOpenInquiry }: MobileFloatingCtaPr
 
       {/* SMS Text Link (Right) */}
       <a
-        href="sms:010-6333-9873?body=안녕하세요 관통사들! 빠른 배관설비 상담 의뢰합니다."
+        href={SMS_HREF}
         id="floating_mobile_sms_btn"
         className="flex-1 flex items-center justify-center space-x-2 bg-gradient-to-r from-blue-600 to-indigo-600 hover:from-blue-500 hover:to-indigo-500 text-white font-black text-sm py-3.5 rounded-xl shadow-lg transition-all active:scale-[0.98] cursor-pointer"
       >

@@ -1,6 +1,7 @@
 import { motion } from 'motion/react';
 import { Phone, MessageSquare, ShieldCheck, Clock, Zap, Snowflake, ChevronRight } from 'lucide-react';
 import { IMAGES } from '../data';
+import { SMS_HREF } from '../sms';
 
 interface HeroProps {
   onScrollToInquiry: () => void;
@@ -110,7 +111,7 @@ export default function Hero({ onScrollToInquiry, onScrollToServices }: HeroProp
 
               {/* SMS direct message button */}
               <a
-                href="sms:010-6333-9873?body=안녕하세요 관통사들! 하수구·변기·싱크대·종합설비 빠른 상담 신청합니다."
+                href={SMS_HREF}
                 className="flex items-center justify-center space-x-3 bg-gradient-to-r from-blue-600 to-indigo-600 hover:from-blue-500 hover:to-indigo-500 text-white font-bold text-sm sm:text-base px-5 sm:px-6 py-3.5 sm:py-4 rounded-xl sm:rounded-2xl shadow-lg hover:-translate-y-0.5 active:translate-y-0 transition-all cursor-pointer"
               >
                 <MessageSquare className="h-4.5 w-4.5 fill-current shrink-0 text-white" />
