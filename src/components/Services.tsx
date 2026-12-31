@@ -42,6 +42,28 @@ export default function Services({ onSelectServiceForInquiry }: ServicesProps) {
           </p>
         </div>
 
+        {/* 겨울철 동파 해빙 안내 */}
+        <div className="mb-10 rounded-2xl border border-cyan-100 bg-gradient-to-r from-cyan-50 via-sky-50 to-blue-50 px-5 py-4 sm:px-6 sm:py-5 text-left">
+          <h3 className="text-base sm:text-lg font-extrabold text-slate-900 tracking-tight break-keep">
+            겨울철 동파해빙·수도해빙 24시 긴급출동
+          </h3>
+          <p className="mt-1.5 text-xs sm:text-sm text-slate-700 font-semibold leading-relaxed break-keep">
+            갑자기 물이 안 나올 때, 24시 긴급 출동 · 동파 해빙 후 누수 여부까지 점검합니다.
+            수도해빙, 수도녹임, 언수도녹임, 보일러해빙, 수도관해빙, 동파해빙 작업을 고온 스팀 장비로 안전하게 진행하며,
+            인천 계양구 계산동·작전동·효성동을 비롯한 서울·인천·김포·부천 전 권역으로 출동합니다.
+          </p>
+          <div className="mt-3 flex flex-wrap gap-1.5">
+            {['수도해빙', '수도녹임', '언수도녹임', '보일러해빙', '수도관해빙', '동파해빙'].map((keyword) => (
+              <span
+                key={keyword}
+                className="rounded-full bg-white/80 border border-cyan-100 px-2.5 py-1 text-[11px] sm:text-xs font-bold text-cyan-800"
+              >
+                {keyword}
+              </span>
+            ))}
+          </div>
+        </div>
+
         {/* Filter Tabs */}
         <div className="flex overflow-x-auto sm:flex-wrap sm:justify-center gap-2 mb-12 pb-3 sm:pb-0 scrollbar-none snap-x snap-mandatory px-4 -mx-4 justify-start">
           {categories.map((cat) => (

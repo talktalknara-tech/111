@@ -4,6 +4,14 @@ import { FAQS } from '../data';
 import { HelpCircle, ChevronDown, MessageSquare, Phone } from 'lucide-react';
 import { SMS_HREF } from '../sms';
 
+const THAWING_FAQ = {
+  id: 'faq_thawing',
+  question: '갑자기 물이 안 나올 때(동파·언수도) 24시 긴급 출동이 가능한가요?',
+  answer: '네, 가능합니다. 갑자기 물이 안 나오고 수도관·보일러가 얼었을 때 24시 긴급 출동으로 수도해빙·수도녹임·언수도녹임·보일러해빙·수도관해빙·동파해빙 작업을 진행하며, 동파 해빙 후 누수 여부까지 점검합니다. 인천 계양구 계산동·작전동·효성동을 비롯한 서울·인천·김포·부천 전 권역으로 출동합니다.',
+};
+
+const ALL_FAQS = [THAWING_FAQ, ...FAQS];
+
 export default function FaqSection() {
   const [openId, setOpenId] = useState<string | null>('faq_1');
 
@@ -31,7 +39,7 @@ export default function FaqSection() {
 
         {/* Accordions */}
         <div className="space-y-4">
-          {FAQS.map((faq) => {
+          {ALL_FAQS.map((faq) => {
             const isOpen = openId === faq.id;
             return (
               <div
