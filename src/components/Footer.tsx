@@ -5,6 +5,37 @@ interface FooterProps {
   onOpenAdmin: () => void;
 }
 
+// 권역별 정적 안내 페이지(/areas/{slug}/) 링크. 표시 순서는 서울·인천·김포·부천.
+const AREA_LINKS: { region: string; areas: { label: string; slug: string }[] }[] = [
+  {
+    region: '서울',
+    areas: [
+      { label: '영등포구', slug: 'yeongdeungpo' },
+      { label: '강서구', slug: 'gangseo' },
+      { label: '양천구', slug: 'yangcheon' },
+      { label: '구로구', slug: 'guro' },
+      { label: '금천구', slug: 'geumcheon' },
+      { label: '동작구', slug: 'dongjak' },
+    ],
+  },
+  {
+    region: '인천',
+    areas: [
+      { label: '계양구', slug: 'gyeyang' },
+      { label: '부평구', slug: 'bupyeong' },
+      { label: '서구', slug: 'seogu' },
+    ],
+  },
+  {
+    region: '김포',
+    areas: [{ label: '김포시', slug: 'gimpo' }],
+  },
+  {
+    region: '부천',
+    areas: [{ label: '부천시', slug: 'bucheon' }],
+  },
+];
+
 export default function Footer({ onScrollToSection, onOpenAdmin }: FooterProps) {
   return (
     <footer id="footer" className="bg-slate-900 text-white pt-16 pb-28 border-t border-slate-800">
@@ -63,6 +94,27 @@ export default function Footer({ onScrollToSection, onOpenAdmin }: FooterProps) 
           </div>
 
         </div>
+
+        {/* Regional landing pages (static HTML under /areas/{slug}/) */}
+        <nav aria-label="권역별 출동 안내" className="py-8 border-b border-slate-800 text-left">
+          <h4 className="text-xs font-bold text-slate-500 uppercase tracking-widest mb-4">권역별 출동 안내</h4>
+          <div className="flex flex-wrap gap-x-6 gap-y-3">
+            {AREA_LINKS.map((group) => (
+              <div key={group.region} className="flex items-center flex-wrap gap-1.5">
+                <span className="text-[11px] font-black text-brand-400 mr-1">{group.region}</span>
+                {group.areas.map((area) => (
+                  <a
+                    key={area.slug}
+                    href={`/areas/${area.slug}/`}
+                    className="text-[11px] font-semibold text-slate-400 hover:text-white bg-slate-800/70 hover:bg-slate-700 border border-slate-700/70 rounded-full px-2.5 py-1 transition-colors"
+                  >
+                    {area.label}
+                  </a>
+                ))}
+              </div>
+            ))}
+          </div>
+        </nav>
 
         {/* Brand details and copyright */}
         <div className="pt-8 text-center sm:text-left flex flex-col sm:flex-row justify-between items-center gap-4 text-[11px] text-slate-500 font-semibold">
